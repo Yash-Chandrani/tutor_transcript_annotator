@@ -1,0 +1,12 @@
+session_id,turn_id,speaker,text
+TEST1,101,TUTOR,"Hello! How are you doing with the math problem?"
+TEST1,102,STUDENT,"I'm stuck on this fraction problem."
+TEST1,103,TUTOR,"Let's break it down step by step. What do you see?"
+TEST1,104,STUDENT,"I see 3/4 divided by 1/2."
+TEST1,105,TUTOR,"Great! Remember, when dividing fractions, you flip the second one and multiply."
+TEST1,106,STUDENT,"So it becomes 3/4 times 2/1?"
+TEST1,107,TUTOR,"Exactly! Now what's 3/4 times 2/1?"
+TEST1,108,STUDENT,"6/4?"
+TEST1,109,TUTOR,"Good! Can you simplify 6/4?"
+TEST1,110,STUDENT,"3/2?"
+TEST1,111,TUTOR,"Perfect! You got it!"
